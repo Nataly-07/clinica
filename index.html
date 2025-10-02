@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <Title>Clínica Odontológica</Title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <h1> 🦷 Clínica Odontológica </h1>
+        
+        <!-- Navegación por pestañas -->
+        <div class="tabs">
+            <button class="tab-button active" onclick="mostrarTab('pacientes')">👥 Pacientes</button>
+            <button class="tab-button" onclick="mostrarTab('citas')">📅 Citas</button>
+        </div>
+
+        <!-- Sección de Pacientes -->
+        <div id="pacientes-tab" class="tab-content active">
+            <h2>Gestión de Pacientes</h2>
+            
+            <!-- Formulario para agregar paciente -->
+            <div class="form-container">
+                <h3>Agregar Nuevo Paciente</h3>
+                <input type="text" id="nombre-paciente" placeholder="Nombre completo">
+                <input type="text" id="documento-paciente" placeholder="Número de documento">
+                <input type="text" id="telefono-paciente" placeholder="Teléfono">
+                <input type="email" id="correo-paciente" placeholder="Correo electrónico">
+                <button id="btn-agregar-paciente">➕ Agregar Paciente</button>
+            </div>
+
+            <!-- Lista de pacientes -->
+            <div class="lista-container">
+                <h3>Lista de Pacientes</h3>
+                <ul id="lista-pacientes"></ul>
+            </div>
+        </div>
+
+        <!-- Sección de Citas -->
+        <div id="citas-tab" class="tab-content">
+            <h2>Gestión de Citas</h2>
+            
+            <!-- Formulario para agregar cita -->
+            <div class="form-container">
+                <h3>Agregar Nueva Cita</h3>
+                <select id="paciente-cita">
+                    <option value="">Seleccionar paciente...</option>
+                </select>
+                <input type="date" id="fecha-cita">
+                <input type="time" id="hora-cita">
+                <select id="odontologo-cita">
+                    <option value="">Seleccionar odontólogo...</option>
+                    <option value="Dr. Carlos Mendoza">Dr. Carlos Mendoza</option>
+                    <option value="Dra. Ana Ruiz">Dra. Ana Ruiz</option>
+                    <option value="Dr. Luis García">Dr. Luis García</option>
+                    <option value="Dra. María López">Dra. María López</option>
+                </select>
+                <textarea id="observaciones-cita" placeholder="Observaciones..."></textarea>
+                <button id="btn-agregar-cita">📅 Agregar Cita</button>
+            </div>
+
+            <!-- Lista de citas -->
+            <div class="lista-container">
+                <h3>Lista de Citas</h3>
+                <ul id="lista-citas"></ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
